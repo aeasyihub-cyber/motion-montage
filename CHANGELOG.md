@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0 (2026-12-13): camera language, reference remakes, props world
+- New `references/camera-lens-library.md`: 23 named camera moves with recipes, speeds, sounds and common mistakes; signature recipes (drone pull-back, dolly zoom, screen-in-screen pull-back); lens rules. Every storyboard card now names a move and a lens.
+- New `references/remake-from-reference.md`: measure a reference video (frames, contact sheets, script), write a montage breakdown, pass an originality gate, then beat it.
+- New "Studio Props World" preset: one light world, realistic metaphor props at 3 depths, continuous camera journey, focus-in type with accent slams.
+- Storyboard rules: SFX peaks sit on the visual event (advance the picture, never the voice); client board page with live 9:16 frames, 3 options per scene, note boxes and one "send comments" button.
+
 ## 1.2.0 (2026-11-05): lessons from the Arabic Claude-montage reel
 - New `engine/align/` (esalign, refine_pauses, phrase_even, snap_minima, dp_align): forced alignment with no ASR model (eSpeak NG + MFCC DTW), for blocked networks and Arabic dialects.
 - Ghost karaoke is now opt-in. New intake step: ask the reveal style and show what each option does (`references/reveal-styles.md`).

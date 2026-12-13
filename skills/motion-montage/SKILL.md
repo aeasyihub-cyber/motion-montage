@@ -46,6 +46,8 @@ Collect the following, or infer it from the files attached:
 
 If the script is missing, ask. **Never invent the words a person will say.**
 
+**Reference video supplied ("make it like this, but better")?** Follow `references/remake-from-reference.md`: measure it, write the breakdown, pass the originality gate (no copied wording, premise, metaphors or beat order), then beat it.
+
 ## Phase 1: Timing (`montage-timing`)
 
 The clock of the edit is the voice, or the beat. Nothing is timed by hand-typed seconds.
@@ -88,6 +90,7 @@ S03 · 5.00–7.50 · paper · "Every motion you see… is code."
   life:    camera push 1.00→1.04 · code lines type at 28cps · cursor blink
   exit:    → cut S04 at at('colors')-0.1 · type: slats(7, up) · whoosh
   sfx:     pop @ at('code') · click×6 during typing (−24 dB)
+  camera:  dolly in · 35mm · 0.8 s outCubic, settles on at('code')
 ```
 
 Rules to board by (from `references/composition-layout.md` and `references/rhythm-editing.md`):
@@ -99,6 +102,9 @@ Rules to board by (from `references/composition-layout.md` and `references/rhyth
 - **Don't duplicate captions.** If the words are already big on screen, hide the caption box.
 - **Reveal style: ASK, never assume.** Before the storyboard, ask which text style the user wants and show these options with what each does to the video (details in `references/reveal-styles.md`): **Sync-only** (default: nothing is visible until its word is spoken), **Ghost karaoke** (whole line faintly visible, lit word by word: fills frames and thumbnails, but the viewer reads ahead of the voice), **Hero words only** (only key words on screen, big), **Captions bar** (small lower-third, voice-led). Never use ghost text unless the user chose it; some clients reject it as "text before the voice".
 - **Sync rule.** Text, images, icons and skill cards appear on the onset of the word that names them (±0.1 s), never before and never long after. A card or list row has its own word. Check this per element in QC.
+- **Name a camera move and a lens on every card** from `references/camera-lens-library.md`. No two consecutive scenes with the same move; at most 2 lens families per film.
+- **SFX peaks sit on the visual event.** A whoosh peak lands on the frame where the cut or whip is fastest, a pop on the frame the object appears. If the sound arrives first, advance the picture, never the voice.
+- **Board page for the client.** When the user reviews visually, publish the board as a page: a live 9:16 frame per scene looping its camera move, safe zones hatched, 3 options per scene, a note box per scene plus a general one, and one "send comments" button that copies every choice and note.
 - **Slot, then payoff.** A container (a yellow block, a card) lands 0.5–1.5 s before its hero word, and the word slams into it on the onset. Never leave a CTA line alone on a bare background.
 
 ## Phase 4: Build (`montage-motion`, then `montage-editor`)
@@ -179,4 +185,6 @@ Otherwise it returns a numbered fix list to the owning agent, and you loop from 
 - `engine/`: the renderer, runtime libraries, audio, voice and QC tools (`references/engine-api.md`).
 - `templates/voice-kinetic/`: voice-driven kinetic type (captions, highlight, strike, sticker, waveform).
 - `templates/showreel/`: music-driven promo (fit type, cascade, counter, film strip, beat meter, footage with a speed ramp, track-in title).
+- `references/camera-lens-library.md`: 23 camera moves, signature recipes (drone pull-back, dolly zoom, screen-in-screen) and lens rules.
+- `references/remake-from-reference.md`: remaking the style of someone else's video without copying it.
 - `references/`: the craft. Read the one for the phase you are in, not all of them at once.

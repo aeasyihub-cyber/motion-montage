@@ -114,7 +114,7 @@ See [`skills/motion-montage/references/engine-api.md`](skills/motion-montage/ref
 agents/                7 studio agents
 skills/motion-montage/
   SKILL.md             the pipeline and gates
-  references/          motion grammar, transitions, typography, layout, rhythm, sound, voice, presets, QC rubric
+  references/          motion grammar, camera and lens library, transitions, typography, layout, rhythm, sound, voice, presets, remaking a reference video, QC rubric
   engine/              render.mjs · lib/ (motion, stage, text, transitions) · audio/ · voice/ · qc/
   templates/           voice-kinetic · showreel
 examples/              a script with #markers and *emphasis*
