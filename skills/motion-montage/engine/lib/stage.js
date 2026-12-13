@@ -183,7 +183,7 @@
    *  - two visible text blocks overlapping
    * Mark text blocks with class "qc" (or data-qc). Safe area set by MM.SAFE.
    */
-  MM.SAFE = { top: 288, bottom: 1344, left: 65, right: 1015, W: 1080, H: 1920, tol: 12 }; // Reels: top 15%, bottom 30%, sides 6%
+  MM.SAFE = { top: 288, bottom: 1344, left: 60, right: 1020, W: 1080, H: 1920, tol: 12 }; // Reels: top 15%, bottom 30%, sides ~5.5%
   function visibleOpacity(el) {
     let o = 1;
     for (let n = el; n && n !== document.body; n = n.parentElement) {

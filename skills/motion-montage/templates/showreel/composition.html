@@ -44,8 +44,8 @@ html, body { margin: 0; background: #000; }
   <!-- S1 · HOOK: "EVERY FRAME" fills the width ------------------------------------------------ -->
   <section class="scene paper" id="s1">
     <div class="layer" data-depth="0.25">
-      <div class="abs mono qc" style="left:60px;top:230px;color:var(--muted)" data-qc="label">Motion Montage · 001</div>
-      <div class="abs mono qc" style="right:60px;top:230px;color:var(--muted)" id="tc" data-qc="timecode">00:00:00</div>
+      <div class="abs mono qc" style="left:60px;top:300px;color:var(--muted)" data-qc="label">Motion Montage · 001</div>
+      <div class="abs mono qc" style="right:60px;top:300px;color:var(--muted)" id="tc" data-qc="timecode">00:00:00</div>
     </div>
     <div class="layer" data-depth="1">
       <div class="abs" style="left:72px;top:560px;width:940px;line-height:.84;font-weight:900;letter-spacing:-.045em">
@@ -63,7 +63,7 @@ html, body { margin: 0; background: #000; }
       <div class="abs" id="c2" style="left:760px;top:1180px;width:400px;height:520px;border-radius:36px;background:#1A1A20;border:1px solid #2a2a33"></div>
     </div>
     <div class="layer" data-depth="1">
-      <div class="abs" style="left:76px;top:640px;width:940px">
+      <div class="abs" style="left:76px;top:560px;width:940px">
         <div id="s2l1" class="qc" data-qc="Motion" style="font-family:var(--serif);font-style:italic;font-weight:300;font-size:250px;line-height:1;letter-spacing:-.03em">Motion</div>
         <div id="s2l2" class="qc" data-qc="is not" style="font-weight:700;font-size:150px;line-height:1.1;letter-spacing:-.04em;margin:10px 0 0 8px">is not</div>
         <div style="position:relative;display:inline-block" id="s2l3w"><div id="s2l3" class="qc" data-qc="decoration" style="font-family:var(--serif);font-weight:800;font-size:200px;line-height:1.05;letter-spacing:-.035em;color:var(--accent)">decoration.</div></div>
@@ -78,14 +78,14 @@ html, body { margin: 0; background: #000; }
   <!-- S3 · the counter + film strip with motion blur ------------------------------------------- -->
   <section class="scene paper" id="s3">
     <div class="layer" data-depth="1">
-      <div class="abs qc" id="n60" data-qc="60" style="left:0;width:1080px;top:330px;text-align:center;font-family:var(--serif);font-weight:900;font-size:560px;line-height:1;letter-spacing:-.06em;color:var(--accent)">60</div>
-      <div class="abs qc" id="n60l" data-qc="fps label" style="left:0;width:1080px;top:980px;text-align:center;font-size:64px;font-weight:600;letter-spacing:-.02em">frames every second</div>
+      <div class="abs qc" id="n60" data-qc="60" style="left:0;width:1080px;top:380px;text-align:center;font-family:var(--serif);font-weight:900;font-size:560px;line-height:1;letter-spacing:-.06em;color:var(--accent)">60</div>
+      <div class="abs qc" id="n60l" data-qc="fps label" style="left:0;width:1080px;top:1020px;text-align:center;font-size:64px;font-weight:600;letter-spacing:-.02em">frames every second</div>
     </div>
     <div class="layer" data-depth="1.25">
       <div class="abs" id="strip" style="left:0;top:1120px;height:300px;width:4000px;display:flex;gap:22px"></div>
     </div>
     <div class="layer" data-depth="1">
-      <div class="abs qc" id="s3end" data-qc="s3 end" style="left:60px;top:1500px;width:960px;font-size:84px;font-weight:800;letter-spacing:-.035em;line-height:1">each one <span style="font-family:var(--serif);font-style:italic;font-weight:400">designed.</span></div>
+      <div class="abs qc" id="s3end" data-qc="s3 end" style="left:65px;top:1180px;width:950px;font-size:84px;font-weight:800;letter-spacing:-.035em;line-height:1">each one <span style="font-family:var(--serif);font-style:italic;font-weight:400">designed.</span></div>
     </div>
   </section>
 
@@ -101,21 +101,21 @@ html, body { margin: 0; background: #000; }
         </div>
       </div>
       <div class="abs" id="meter" style="left:60px;top:1290px;width:960px;height:220px;display:flex;align-items:flex-end;gap:14px"></div>
-      <div class="abs mono qc" id="bpm" data-qc="bpm" style="left:60px;top:1560px">96 BPM · beat 01</div>
+      <div class="abs mono qc" id="bpm" data-qc="bpm" style="left:65px;top:1260px">96 BPM · beat 01</div>
     </div>
   </section>
 
   <!-- S5 · footage in a device, 3D tilt, speed ramp ------------------------------------------ -->
   <section class="scene dark" id="s5">
     <div class="layer" data-depth="0.6">
-      <div class="abs qc" id="s5t" data-qc="Footage" style="left:60px;top:250px;font-size:120px;font-weight:900;letter-spacing:-.045em;line-height:.95">Footage,<br><span style="font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)">ramped.</span></div>
+      <div class="abs qc" id="s5t" data-qc="Footage" style="left:60px;top:310px;font-size:120px;font-weight:900;letter-spacing:-.045em;line-height:.95">Footage,<br><span style="font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent)">ramped.</span></div>
     </div>
     <div class="layer" data-depth="1">
       <div class="abs" id="phone" style="left:250px;top:560px;width:580px;height:1030px;border-radius:64px;overflow:hidden;background:#222;box-shadow:0 60px 120px rgba(0,0,0,.55);border:10px solid #23232a">
         <img id="fimg" style="width:100%;height:100%;object-fit:cover;display:block">
         <div id="fph" class="abs" style="inset:0;background:linear-gradient(160deg,#3a2a6a,#120c22);display:none"></div>
       </div>
-      <div class="abs mono qc" id="speed" data-qc="speed" style="left:60px;top:1630px;color:var(--paper)">speed 1.00×</div>
+      <div class="abs mono qc" id="speed" data-qc="speed" style="left:65px;top:1260px;color:var(--paper)">speed 1.00×</div>
     </div>
     <div class="vignette"></div>
   </section>

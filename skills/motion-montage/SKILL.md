@@ -88,7 +88,7 @@ Write `project/BOARD.md`, one card per scene:
 ```
 S03 · 5.00–7.50 · paper · "Every motion you see… is code."
   focal:   the word "code" (yellow highlight, 300px serif italic sticker)
-  layout:  headline top-third, editor card 960w bottom half, nothing below y1700
+  layout:  headline top-third, editor card 960w bottom half, nothing below y1344
   enter:   words rise on onset (snap 0.4s) · card lands with spring.land from y+300
   life:    camera push 1.00→1.04 · code lines type at 28cps · cursor blink
   exit:    → cut S04 at at('colors')-0.1 · type: slats(7, up) · whoosh

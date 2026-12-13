@@ -1,7 +1,10 @@
 # Changelog
 
+## 1.3.3 (2026-12-13): templates inside the new safe zones
+- `showreel` and `voice-kinetic` templates moved inside the 15% / 30% Reels zones (layout probe clean, same as before); captions bar now sits at y ≈ 1200–1320.
+
 ## 1.3.2 (2026-12-13): review fixes
-- Reels safe zones tightened to top 15%, bottom 30%, sides 6% (`MM.SAFE` and the layout table).
+- Reels safe zones tightened to top 15%, bottom 30%, sides ~5.5% (`MM.SAFE` and the layout table).
 - Voice: ask at intake (untouched by default, or light clean-up); removes the conflict between the clean-up step and the "do not touch the voice" rule.
 - README: Node 22+, `--shutter 4` for finals, critic described with the 9/8 bar.
 
