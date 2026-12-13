@@ -48,6 +48,14 @@ Swap the `:root` tokens in the template. All fonts are free (OFL) and on npm as 
 ## 7. Sky Light (soft, easy on the eye)
 See `reveal-styles.md` for the palette values. Light background, white cards, one blue key colour, one warm accent for the payoff only.
 
+## 8. Studio Props World (one long world, real objects)
+- **World:** a seamless light studio (#EEF0F4 → white radial), soft top light, contact shadows under every object.
+- **Imagery:** one realistic object per idea, chosen as a metaphor (a sealed envelope = "something is missing", a slot machine = "same result every try"). Supplied PNG cut-outs or generated ones with a transparent background (ask before spending any credits). Repeat the object at 3 depths: a sharp hero, blurred copies near and far for depth of field.
+- **Camera:** one continuous journey through the world; whips with heavy motion blur between ideas; a screen-in-screen pull-back for the "this very video" beat. Moves from `camera-lens-library.md`.
+- **Type:** dark ink, bold rounded sans (Readex Pro for Arabic, Inter Tight or Geist for Latin). Normal words focus-in (blur 8→0, 0.35 s); key words slam in the accent colour. Keyword in a black pill with a blinking caret.
+- **Colour:** neutral world, ONE accent picked for the topic or the brand; an extra colour only for one payoff moment.
+- **Avoid:** text-only scenes, cartoon clip-art next to photoreal props, more than one accent at once.
+
 ## Building a brand preset from a logo
 1. Sample 2–3 colours from the logo (dominant plus accent). Add a light and a dark neutral tuned toward the brand hue.
 2. Match the type personality: geometric logo → geometric sans; serif logo → serif display plus a neutral sans.
