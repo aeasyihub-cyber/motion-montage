@@ -40,7 +40,7 @@ Type is the actor. Its size, weight and timing perform the voice.
 
 - A sentence block appears whole when the sentence starts, and the active word gets `.on`. Key words get a white box and a 1→1.12→1 pop.
 - **Hide captions while the same words are big on screen.** Duplicates are the most common amateur tell.
-- Position: 9:16 → y ≈ 1520–1600, never below 1700 (platform UI). The box is `rgba(12,12,14,.84)`, radius 20, 40–48 px.
+- Position: 9:16 → y ≈ 1200–1320, never below 1344 (platform UI, bottom 30%). The box is `rgba(12,12,14,.84)`, radius 20, 40–48 px.
 - Captions match the voice word for word, with no added words. Don't put a trailing full stop on Latin words in RTL lines (bidi jumps).
 
 ## Arabic, Persian, Urdu (RTL)
