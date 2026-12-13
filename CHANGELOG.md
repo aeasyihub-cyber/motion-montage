@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.2 (2026-12-13): review fixes
+- Reels safe zones tightened to top 15%, bottom 30%, sides 6% (`MM.SAFE` and the layout table).
+- Voice: ask at intake (untouched by default, or light clean-up); removes the conflict between the clean-up step and the "do not touch the voice" rule.
+- README: Node 22+, `--shutter 4` for finals, critic described with the 9/8 bar.
+
 ## 1.3.1 (2026-12-13): the 9/10 bar
 - New scored category **Camera** in the QC rubric.
 - Ship bar raised: motion, camera, life and edit must each score ≥ 9/10 (others ≥ 8). Up to four fix loops.

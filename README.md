@@ -29,7 +29,7 @@ Motion Montage encodes what a senior motion designer and editor do by reflex, th
 | Cuts that land on the word or beat | Whisper word timestamps → `MM.at('word')`; a beat grid from the music |
 | Transitions chosen by meaning | 12 types (whip, zoom, slats, sweep, stack, iris, …) and an editor agent that never repeats one back-to-back |
 | Sound with weight | Synthesised bed + 9 SFX types fired from picture cues, ducking, two-pass −14 LUFS |
-| A tough reviewer | `qc_video.py` detects **dead air**, loudness, sync drift and cuts; the critic agent scores 8 categories and blocks delivery below 8/10 |
+| A tough reviewer | `qc_video.py` detects **dead air**, loudness, sync drift and cuts; the critic agent scores 9 categories and blocks delivery unless motion, camera, life and edit reach 9/10 and the rest 8/10 |
 
 ## The studio
 
@@ -87,7 +87,7 @@ E=skills/motion-montage/engine
 bash $E/new_project.sh my-film showreel                       # or voice-kinetic
 node $E/render.mjs --comp my-film/composition.html --every 0.5     # contact sheet
 node $E/render.mjs --comp my-film/composition.html --qc            # layout probe
-node $E/render.mjs --comp my-film/composition.html --shutter 2     # final, with motion blur
+node $E/render.mjs --comp my-film/composition.html --shutter 4     # final, with motion blur (2 for drafts)
 python3 $E/audio/sound.py bed --dur 16 --bpm 96 --out bed.wav
 python3 $E/audio/sound.py sfx --cues my-film/out/cues.json --out sfx.wav
 python3 $E/audio/sound.py mix --bed bed.wav --sfx sfx.wav --out mix.wav
@@ -122,7 +122,7 @@ examples/              a script with #markers and *emphasis*
 
 ## Requirements and performance
 
-Node ≥ 18, Python ≥ 3.9 with numpy, and ffmpeg. Speed is about 2.5–3 frames/s per CPU core at 1080×1920. A 16 s film at 60 fps with `--shutter 2` renders in about 7 min on 2 cores and about 2 min on 8.
+Node 22 or newer (current Playwright), Python ≥ 3.9 with numpy, and ffmpeg. Speed is about 2.5–3 frames/s per CPU core at 1080×1920. A 16 s film at 60 fps with `--shutter 2` renders in about 7 min on 2 cores and about 2 min on 8.
 
 ## Credits and licence
 

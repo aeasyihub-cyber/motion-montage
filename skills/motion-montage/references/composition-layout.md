@@ -4,7 +4,7 @@
 
 | Format | Frame | Keep text inside | Why |
 |---|---|---|---|
-| 9:16 Reels/TikTok/Shorts | 1080×1920 | x 60–1020, y 200–1700 | Top: status and username. Bottom 220 px: caption UI and buttons. Right 120 px at y>1100: like/comment rail. |
+| 9:16 Reels/TikTok/Shorts | 1080×1920 | x 65–1015, y 288–1344 (top 15%, bottom 30%, sides 6%) | Top: status and username. Bottom 30%: caption, audio line and buttons. Right side at y>1100: like/comment rail. Conservative on purpose: captions grow when expanded. |
 | 1:1 feed | 1080×1080 | 60–1020 both | Crop safety |
 | 4:5 feed | 1080×1350 | x 60–1020, y 80–1270 | |
 | 16:9 YouTube | 1920×1080 | x 96–1824, y 54–1026 (title-safe 5%) | Bottom-right: the end-screen element area in the last 20 s |
