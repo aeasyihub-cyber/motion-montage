@@ -56,6 +56,9 @@ The clock of the edit is the voice, or the beat. Nothing is timed by hand-typed 
 First-time setup: `cd $E && npm install && npx playwright install chromium`, plus `pip install numpy faster-whisper`. ffmpeg must be on PATH.
 
 ```bash
+# voice: ASK first — untouched (default) or light clean-up. Untouched = convert to wav only, no denoise/EQ/compression:
+ffmpeg -i raw.m4a -ar 48000 -ac 1 voice-clean.wav
+# only if the user chose light clean-up:
 bash   $E/voice/clean_voice.sh raw.m4a voice-clean.wav [rnnoise.rnnn]
 python3 $E/voice/separate.py old-video.mp4 --out voice.wav --model UVR-MDX-NET-Voc_FT.onnx   # remake mode: no raw voice? pull it out of the old video
 # no ASR model reachable (blocked network, Arabic dialect)? align the script to the voice with eSpeak + DTW; see references/no-asr-alignment.md
