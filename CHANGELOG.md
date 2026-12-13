@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1 (2026-12-13): the 9/10 bar
+- New scored category **Camera** in the QC rubric.
+- Ship bar raised: motion, camera, life and edit must each score ≥ 9/10 (others ≥ 8). Up to four fix loops.
+- "What a 9 needs" checklist for motion, camera, life and edit.
+
 ## 1.3.0 (2026-12-13): camera language, reference remakes, props world
 - New `references/camera-lens-library.md`: 23 named camera moves with recipes, speeds, sounds and common mistakes; signature recipes (drone pull-back, dolly zoom, screen-in-screen pull-back); lens rules. Every storyboard card now names a move and a lens.
 - New `references/remake-from-reference.md`: measure a reference video (frames, contact sheets, script), write a montage breakdown, pass an originality gate, then beat it.
