@@ -156,8 +156,8 @@ python3 $E/qc/qc_video.py final.mp4 --timeline project/timeline.json --cues out/
 ```
 
 Then the critic watches: a still from every scene, the 2 s around every cut, the first and last frames.
-It scores `references/qc-rubric.md`. **Ship only when there are no hard fails and every category scores ≥ 8/10.**
-Otherwise it returns a numbered fix list to the owning agent, and you loop from that phase. Two loops at most, then show the user what's left.
+It scores `references/qc-rubric.md`. **Ship only when there are no hard fails, motion, camera, life and edit each score ≥ 9/10, and every other category scores ≥ 8/10.**
+Otherwise it returns a numbered fix list to the owning agent, and you loop from that phase. Up to four loops, then show the user the scores and what's left.
 
 ## Deliver
 

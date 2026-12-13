@@ -32,10 +32,10 @@ ffmpeg -v error -ss <t> -i final.mp4 -frames:v 1 frame_<t>.png    # 0.00, each s
 
 ## Report (exact format)
 ```
-SCORE  composition _ · type _ · motion _ · sync _ · edit _ · life _ · sound _ · brand _
+SCORE  composition _ · type _ · motion _ · camera _ · sync _ · edit _ · life _ · sound _ · brand _
 HARD   none | H#: detail @ time
 FIX    1. [category] time — problem — concrete change → owner agent
        …
 VERDICT  SHIP | LOOP
 ```
-SHIP only when there are no hard fails and every score is ≥ 8. Be specific: times, elements, numbers. Praise in one line at most, and only if it's earned.
+SHIP only when there are no hard fails, motion, camera, life and edit are each ≥ 9, and every other score is ≥ 8. Judge camera against `references/camera-lens-library.md`: list the move and lens you see in each scene. Be specific: times, elements, numbers. Praise in one line at most, and only if it's earned.
