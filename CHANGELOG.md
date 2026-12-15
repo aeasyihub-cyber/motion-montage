@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0 (2026-12-15): the quality bar and designed 3D worlds
+- New **quality bar** in SKILL.md: every film is a designed world built for its topic, with a cinematic camera per scene, one design system, story told by objects changing state, and real frames before approval. Lighting and glow are tools chosen by topic, not a requirement.
+- New `references/3d-world.md`: three.js inside a deterministic composition (camera rig with cut blending, `setViewOffset` to keep the type zone clean, focus pull with BokehPass, drone pull-back without blowouts, glass UI cards with leader lines) and a table of look problems found in real stills with their fixes.
+- New `engine/three/build_three.sh`: bundles three@0.170 with EffectComposer, UnrealBloomPass, BokehPass, OutputPass, RoomEnvironment and RoundedBoxGeometry into one classic script for `file://` renders.
+- Storyboard: the client board shows real rendered stills and a 10–15 s motion preview, never CSS sketches. New look-dev step on a provisional word clock when the voice isn't recorded yet.
+
 ## 1.3.3 (2026-12-13): templates inside the new safe zones
 - `showreel` and `voice-kinetic` templates moved inside the 15% / 30% Reels zones (layout probe clean, same as before); captions bar now sits at y ≈ 1200–1320.
 

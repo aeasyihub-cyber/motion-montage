@@ -18,6 +18,17 @@ voice / music / footage ──► TIMING ──► STORYBOARD ──► BUILD �
                               └────────────┴─────────────┴───────────┴────── fix list (loop) ◄────────────┘
 ```
 
+## The quality bar (every film, whatever the topic)
+
+A film is a **designed world**, never text on a background or a slideshow. Every film, on any subject:
+- **A world built for the topic:** a 3D scene, or real photos, footage and 2.5D parallax layers, with depth, materials and one focal point. The look follows the subject (night glass for tech, daylight, paper or film for human, food, property or news topics). Lighting, glow and bloom are tools, not a requirement.
+- **A cinematic camera:** a different named move per scene from `references/camera-lens-library.md`, motivated by the words, blended across cuts, with a focus pull on close 3D shots.
+- **One design system** (palette, two type families, one card style, one hero-word treatment) and a clean type zone above the subject.
+- **Story in the picture:** objects change state on the word that names the change, so the film reads with the sound off.
+- **Real frames before approval:** the client sees real rendered stills and a short motion preview, built on a provisional word clock if the voice isn't recorded yet.
+
+Recipes, the three.js setup and the look checks that caught real problems: `references/3d-world.md`.
+
 ## The studio (agents)
 
 These live in the plugin's `agents/` folder. When subagents aren't available, play each role yourself, in order, and keep its gate.
@@ -107,7 +118,8 @@ Rules to board by (from `references/composition-layout.md` and `references/rhyth
 - **Sync rule.** Text, images, icons and skill cards appear on the onset of the word that names them (±0.1 s), never before and never long after. A card or list row has its own word. Check this per element in QC.
 - **Name a camera move and a lens on every card** from `references/camera-lens-library.md`. No two consecutive scenes with the same move; at most 2 lens families per film.
 - **SFX peaks sit on the visual event.** A whoosh peak lands on the frame where the cut or whip is fastest, a pop on the frame the object appears. If the sound arrives first, advance the picture, never the voice.
-- **Board page for the client.** When the user reviews visually, publish the board as a page: a live 9:16 frame per scene looping its camera move, safe zones hatched, 3 options per scene, a note box per scene plus a general one, and one "send comments" button that copies every choice and note.
+- **Board page for the client.** When the user reviews visually, publish the board as a page: a 9:16 frame per scene with safe zones hatched, 3 options per scene, a note box per scene plus a general one, and one "send comments" button that copies every choice and note. The frames are **real rendered stills** from the composition (with a slow push), plus a 10–15 s motion preview with bed and SFX; never CSS sketches.
+- **Look-dev before the voice.** If the recording isn't ready, build the composition on a provisional word clock from the script (`references/3d-world.md` §2), render the board stills and the preview, then retime on the real voice.
 - **Slot, then payoff.** A container (a yellow block, a card) lands 0.5–1.5 s before its hero word, and the word slams into it on the onset. Never leave a CTA line alone on a bare background.
 
 ## Phase 4: Build (`montage-motion`, then `montage-editor`)
@@ -190,4 +202,6 @@ Otherwise it returns a numbered fix list to the owning agent, and you loop from 
 - `templates/showreel/`: music-driven promo (fit type, cascade, counter, film strip, beat meter, footage with a speed ramp, track-in title).
 - `references/camera-lens-library.md`: 23 camera moves, signature recipes (drone pull-back, dolly zoom, screen-in-screen) and lens rules.
 - `references/remake-from-reference.md`: remaking the style of someone else's video without copying it.
+- `references/3d-world.md`: the quality bar, designed 3D worlds in three.js (camera rig, focus pull, type-zone offset, look checks), look-dev before the voice.
+- `engine/three/build_three.sh`: bundles three.js and its post-processing passes into `lib/three-bundle.js` for a 3D-world composition.
 - `references/`: the craft. Read the one for the phase you are in, not all of them at once.
