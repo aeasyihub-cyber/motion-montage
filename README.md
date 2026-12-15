@@ -24,7 +24,8 @@ Motion Montage encodes what a senior motion designer and editor do by reflex, th
 |---|---|
 | Fill the frame and use scale contrast | `MM.text.fit()`, a layout probe that flags off-frame, unsafe and colliding text |
 | Ease, stagger, overlap and settle | An easing vocabulary chosen by intent (`snap`, `glide`, `whip`, `exit`), closed-form springs, stagger patterns |
-| A camera that's never dead | Parallax depth layers, push-ins, seeded handheld drift |
+| A camera that's never dead | Parallax depth layers, push-ins, seeded handheld drift, and full 3D worlds (three.js) with a cinematic rig, focus pulls and bloom |
+| A designed world, not a slideshow | A quality bar every film must pass: a world built for its topic, objects that change state on the word, real frames and a motion preview before approval |
 | Motion blur | True sub-frame shutter (`--shutter 2/4`) plus velocity-based directional blur |
 | Cuts that land on the word or beat | Whisper word timestamps → `MM.at('word')`; a beat grid from the music |
 | Transitions chosen by meaning | 12 types (whip, zoom, slats, sweep, stack, iris, …) and an editor agent that never repeats one back-to-back |
@@ -114,8 +115,8 @@ See [`skills/motion-montage/references/engine-api.md`](skills/motion-montage/ref
 agents/                7 studio agents
 skills/motion-montage/
   SKILL.md             the pipeline and gates
-  references/          motion grammar, camera and lens library, transitions, typography, layout, rhythm, sound, voice, presets, remaking a reference video, QC rubric
-  engine/              render.mjs · lib/ (motion, stage, text, transitions) · audio/ · voice/ · qc/
+  references/          motion grammar, camera and lens library, 3D worlds, transitions, typography, layout, rhythm, sound, voice, presets, remaking a reference video, QC rubric
+  engine/              render.mjs · lib/ (motion, stage, text, transitions) · three/ (three.js bundle) · audio/ · voice/ · qc/
   templates/           voice-kinetic · showreel
 examples/              a script with #markers and *emphasis*
 ```
